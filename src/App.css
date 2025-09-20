@@ -1,0 +1,100 @@
+/* App.css - add this file and import it into App.js */
+
+/* page-level centering */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7f9;
+}
+
+/* main card container centered on page */
+.bmi-container {
+  min-height: 100%;
+  display: flex;
+  align-items: center;        /* vertical center */
+  justify-content: center;    /* horizontal center */
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+/* the actual card */
+.bmi-card {
+  width: 320px;               /* match screenshot proportions */
+  background: #ffffff;
+  border: 1px solid #d7d7d7;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+  padding: 18px 22px;
+  border-radius: 4px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+/* title */
+.bmi-card h1 {
+  font-size: 18px;
+  margin: 6px 0 18px;
+  color: #333;
+  font-weight: 600;
+}
+
+/* form block: vertical layout */
+.bmi-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* label style */
+.bmi-form label {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #222;
+}
+
+/* inputs — consistent widths and spacing */
+.bmi-form input[type="number"] {
+  width: 86%;
+  padding: 8px 10px;
+  margin-bottom: 14px;
+  border: 1px solid #bfbfbf;
+  border-radius: 2px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+/* button container keeps button centered */
+.bmi-action {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 4px;
+}
+
+/* button style */
+.bmi-action button {
+  padding: 8px 14px;
+  border: 1px solid #9b9b9b;
+  background: #f0f0f0;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 2px;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.08) inset;
+}
+
+/* result text */
+.bmi-result {
+  margin-top: 12px;
+  font-size: 15px;
+  color: #111;
+  font-weight: 500;
+}
+
+/* small responsive tweak */
+@media (max-width: 360px) {
+  .bmi-card { width: 92%; padding: 14px; }
+  .bmi-form input[type="number"] { width: 90%; }
+}
